@@ -1,0 +1,7 @@
+{
+  "name": "Kids Fun Videos",
+  "description": "A colorful, safe, and educational video streaming app designed for children aged 3-10 with parental controls and fun learning categories.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
